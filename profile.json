@@ -108,13 +108,8 @@
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "Baileys",
-      "Baileys-MessageBuilder",
-      "codebase-memory-mcp-termux",
-      "edit-mcp"
-    ],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
