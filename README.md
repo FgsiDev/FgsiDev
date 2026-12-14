@@ -1,5 +1,6 @@
 <div align="center">
 
+<<<<<<< HEAD
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=Halo%2C+saya+FgsiDev+%F0%9F%91%8B;Backend+%26+Automation+Developer;Node.js+%7C+REST+API+%7C+WhatsApp+Bot;Building+tools+for+the+ID+dev+community" alt="Typing SVG" />
 
 </div>
@@ -155,3 +156,26 @@ Web scraping & bypass system untuk layanan ad-gate/shortlink Indonesia, dibangun
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0B&height=100&section=footer" />
 </div>
+=======
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m FgsiDev"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="19.523%" alt=""></picture><a href="https://fgsi.surge.sh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="globe"></picture></a><a href="https://fgsi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="vercel"></picture></a><a href="https://github.com/FgsiDev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="7.619%" alt="github"></picture></a><a href="https://whatsapp.com/channel/0029VapkSr45q08hPPPVqy26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="7.619%" alt="whatsapp"></picture></a><a href="https://chat.whatsapp.com/ClTu6hz1PjbCYsliqNGvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="7.619%" alt="whatsapp"></picture></a><a href="https://tiktok.com/@fgsi_preset"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-6-dark.svg"><img src="assets/social-6-light.svg" width="7.619%" alt="tiktok"></picture></a><a href="https://fgsi.dpdns.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-7-dark.svg"><img src="assets/social-7-light.svg" width="7.619%" alt="globe"></picture></a><a href="https://cc.fgsi.dpdns.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-8-dark.svg"><img src="assets/social-8-light.svg" width="7.619%" alt="globe"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="19.523%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/FgsiDev/Baileys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-dark.svg"><img src="assets/project-baileys-light.svg" width="49%" alt="Baileys"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/Baileys-MessageBuilder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-messagebuilder-dark.svg"><img src="assets/project-baileys-messagebuilder-light.svg" width="49%" alt="Baileys-MessageBuilder"></picture></a>
+
+<a href="https://github.com/FgsiDev/codebase-memory-mcp-termux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codebase-memory-mcp-termux-dark.svg"><img src="assets/project-codebase-memory-mcp-termux-light.svg" width="49%" alt="codebase-memory-mcp-termux"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/edit-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-edit-mcp-dark.svg"><img src="assets/project-edit-mcp-light.svg" width="49%" alt="edit-mcp"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://fgsi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/FgsiDev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://fgsi.koyeb.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="fgsi.koyeb.app"></picture></a>
+
+</div>
+>>>>>>> c589cd9 (upgrda)

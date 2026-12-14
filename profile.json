@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "login": "FgsiDev",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "vibrant",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "FgsiDev",
+    "subtitle": "WhatsApp automation & bot developer",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Indonesia"
+      },
+      {
+        "icon": "code",
+        "label": "Open to work · Remote"
+      },
+      {
+        "icon": "star",
+        "label": "fgsi.vercel.app"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "WhatsApp/Baileys automation"
+      },
+      {
+        "icon": "code",
+        "label": "Alight Motion tools & renderer"
+      },
+      {
+        "icon": "palette",
+        "label": "Node.js ESM"
+      },
+      {
+        "icon": "favorite",
+        "label": "Automation & APIs"
+      },
+      {
+        "icon": "favorite",
+        "label": "Practical reverse engineering"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:go",
+            "label": "Go"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:ffmpeg",
+            "label": "FFmpeg"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "Baileys",
+      "Baileys-MessageBuilder",
+      "codebase-memory-mcp-termux",
+      "edit-mcp"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "globe",
+        "url": "https://fgsi.surge.sh/"
+      },
+      {
+        "icon": "brand:vercel",
+        "url": "https://fgsi.vercel.app"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/FgsiDev"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://whatsapp.com/channel/0029VapkSr45q08hPPPVqy26"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://chat.whatsapp.com/ClTu6hz1PjbCYsliqNGvis"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://tiktok.com/@fgsi_preset"
+      },
+      {
+        "icon": "globe",
+        "url": "https://fgsi.dpdns.org"
+      },
+      {
+        "icon": "globe",
+        "url": "https://cc.fgsi.dpdns.org"
+      }
+    ],
+    "variant": "icon",
+    "fill": "brand",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://fgsi.vercel.app",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      },
+      {
+        "icon": "link",
+        "label": "fgsi.koyeb.app",
+        "url": "https://fgsi.koyeb.app",
+        "style": "tonal"
+      }
+    ]
+  }
+}
