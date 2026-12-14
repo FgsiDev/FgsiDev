@@ -1,0 +1,575 @@
+{
+ "key": "e5e68cdd",
+ "stars": 11,
+ "contributions": 166,
+ "repos": 35,
+ "followers": 9,
+ "languages": [
+  [
+   "JavaScript",
+   9834243
+  ],
+  [
+   "TypeScript",
+   1255912
+  ],
+  [
+   "C++",
+   106666
+  ],
+  [
+   "Go",
+   16870
+  ],
+  [
+   "Python",
+   13321
+  ],
+  [
+   "CMake",
+   301
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 8,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "Baileys-MessageBuilder",
+   "url": "https://github.com/FgsiDev/Baileys-MessageBuilder",
+   "text": "Advanced WhatsApp Interactive Message Builder built for creating buttons, carousels, native flows, and AI rich response payloads using Baileys with fluent chaining, flexible payload customization, and scalable architecture for modern bot development.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Baileys",
+   "url": "https://github.com/FgsiDev/Baileys",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Store-SQLJs",
+   "url": "https://github.com/FgsiDev/Store-SQLJs",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Baileys-InMemory-Store",
+   "url": "https://github.com/FgsiDev/Baileys-InMemory-Store",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "tsrelay",
+   "url": "https://github.com/FgsiDev/tsrelay",
+   "text": "Simple Tunnel Forward For Tailscale By Fgsi",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": [
+    "tailscale",
+    "tailscale-alternative",
+    "tailscale-client",
+    "tailscale-funnel",
+    "tailscale-server"
+   ]
+  },
+  {
+   "name": "llama.cpp-bin",
+   "url": "https://github.com/FgsiDev/llama.cpp-bin",
+   "text": "Prebuilt llama.cpp binaries with auto hardware detection (CPU/CUDA/Vulkan/ROCm/Metal). One-line installer for Linux, Termux, macOS and Windows.",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "android",
+    "arm64",
+    "cuda",
+    "gguf",
+    "github-actions",
+    "huggingface",
+    "installer",
+    "llama",
+    "llama-cpp",
+    "llm"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Baileys-MessageBuilder",
+   "url": "https://github.com/FgsiDev/Baileys-MessageBuilder",
+   "text": "Advanced WhatsApp Interactive Message Builder built for creating buttons, carousels, native flows, and AI rich response payloads using Baileys with fluent chaining, flexible payload customization, and scalable architecture for modern bot development.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "codebase-memory-mcp-termux",
+   "url": "https://github.com/FgsiDev/codebase-memory-mcp-termux",
+   "text": "Unofficial Termux (Android/bionic) builds of codebase-memory-mcp, auto-built with GitHub Actions for arm64, arm, x86_64 and x86.",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "aarch64",
+    "android",
+    "android-ndk",
+    "arm64",
+    "claude-code",
+    "code-intelligence",
+    "codebase-memory-mcp",
+    "cross-compiler",
+    "github-actions",
+    "knowledge-graph"
+   ]
+  },
+  {
+   "name": "edit-mcp",
+   "url": "https://github.com/FgsiDev/edit-mcp",
+   "text": "Zero-dependency C++17 MCP server + CLI for precise local file edits: replace by content, line or position, batch edits, line-numbered reads. Includes an Agent Skill.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "cpp",
+    "cpp17",
+    "file-editor",
+    "mcp",
+    "mcp-server"
+   ]
+  },
+  {
+   "name": "llama.cpp-bin",
+   "url": "https://github.com/FgsiDev/llama.cpp-bin",
+   "text": "Prebuilt llama.cpp binaries with auto hardware detection (CPU/CUDA/Vulkan/ROCm/Metal). One-line installer for Linux, Termux, macOS and Windows.",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": [
+    "android",
+    "arm64",
+    "cuda",
+    "gguf",
+    "github-actions",
+    "huggingface",
+    "installer",
+    "llama",
+    "llama-cpp",
+    "llm"
+   ]
+  },
+  {
+   "name": "tsrelay",
+   "url": "https://github.com/FgsiDev/tsrelay",
+   "text": "Simple Tunnel Forward For Tailscale By Fgsi",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": [
+    "tailscale",
+    "tailscale-alternative",
+    "tailscale-client",
+    "tailscale-funnel",
+    "tailscale-server"
+   ]
+  },
+  {
+   "name": "CaptchaX",
+   "url": "https://github.com/FgsiDev/CaptchaX",
+   "text": "All-in-one captcha solver API, Railway-ready",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Store-SQLJs",
+   "url": "https://github.com/FgsiDev/Store-SQLJs",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "API-COLLECTION",
+   "url": "https://github.com/FgsiDev/API-COLLECTION",
+   "text": "LIST API for needs Whatsapp bot",
+   "fork": true,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Kyakuya",
+   "url": "https://github.com/FgsiDev/Kyakuya",
+   "text": "Kyakuya WhatsApp Bot with ESM plugins system",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "doroBase",
+   "url": "https://github.com/FgsiDev/doroBase",
+   "text": "Base Bot Whatsapp Simple bernama Doro dengan Modular Plugins Esm",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Baileys",
+   "url": "https://github.com/FgsiDev/Baileys",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "RestAPIs",
+   "url": "https://github.com/FgsiDev/RestAPIs",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "obscura",
+   "url": "https://github.com/FgsiDev/obscura",
+   "text": "The headless browser for AI agents and web scraping",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "axios-curl",
+   "url": "https://github.com/FgsiDev/axios-curl",
+   "text": "Axios-compatible HTTP client whose transport is the real libcurl installed on the device (native N-API addon, built locally)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "axios",
+    "axios-curl",
+    "curl",
+    "curl-cffi",
+    "curl-library",
+    "http",
+    "libcurl",
+    "libcurl-binding",
+    "libcurl-bindings"
+   ]
+  },
+  {
+   "name": "infomedia",
+   "url": "https://github.com/FgsiDev/infomedia",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Neko-Router",
+   "url": "https://github.com/FgsiDev/Neko-Router",
+   "text": "High-performance, ultra-low overhead headless AI Gateway & Router designed for OpenAI and Anthropic compatible endpoints.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Gowa",
+   "url": "https://github.com/FgsiDev/Gowa",
+   "text": "High Performance & Modular WhatsApp Bot in Go",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "gplaydl",
+   "url": "https://github.com/FgsiDev/gplaydl",
+   "text": "Command Line Google Play APK downloader. Download APK files to your PC directly from Google Play Store.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "downlaoder",
+    "gplay",
+    "gplaydl",
+    "nodejs",
+    "playstore-downloader"
+   ]
+  },
+  {
+   "name": "Wa-gateway",
+   "url": "https://github.com/FgsiDev/Wa-gateway",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "FgsiDev",
+   "url": "https://github.com/FgsiDev/FgsiDev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "recaptcha-solver",
+   "url": "https://github.com/FgsiDev/recaptcha-solver",
+   "text": "A lightweight, modular Node.js library for automating Google reCAPTCHA v2 using the audio challenge fallback.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Baileys-Auth",
+   "url": "https://github.com/FgsiDev/Baileys-Auth",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Bore",
+   "url": "https://github.com/FgsiDev/Bore",
+   "text": "Bore Bin 😴",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "yt-direct",
+   "url": "https://github.com/FgsiDev/yt-direct",
+   "text": "Hello, I present to you my direct YouTube download module for use in your projects.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "baileys-caller",
+   "url": "https://github.com/FgsiDev/baileys-caller",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "docker-ubuntu-desktop",
+   "url": "https://github.com/FgsiDev/docker-ubuntu-desktop",
+   "text": "Ubuntu Desktop Web Browser Accessible Docker Image",
+   "fork": true,
+   "stars": 0,
+   "language": "Dockerfile",
+   "topics": []
+  },
+  {
+   "name": "wesker-bot",
+   "url": "https://github.com/FgsiDev/wesker-bot",
+   "text": "simple base use baileys whiskeysockets yang sudah support button (nativeFlowMessage dan interactiveMessage). cocok untuk yang lagi nyari base polosan dan siap dikembangkan. dont forget to hit the stars :>",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "BANGSULBOTZ_V2_PUBLIK",
+   "url": "https://github.com/FgsiDev/BANGSULBOTZ_V2_PUBLIK",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Baileys-1",
+   "url": "https://github.com/FgsiDev/Baileys-1",
+   "text": "Socket-based TS/JavaScript API for WhatsApp Web",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "puppeteer-real-browser-fix",
+   "url": "https://github.com/FgsiDev/puppeteer-real-browser-fix",
+   "text": "This package is designed to bypass puppeteer's bot-detecting captchas such as Cloudflare. It acts like a real browser and can be managed with puppeteer.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Baileys-InMemory-Store",
+   "url": "https://github.com/FgsiDev/Baileys-InMemory-Store",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ChiiMD",
+   "url": "https://github.com/FgsiDev/ChiiMD",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "qris-api",
+   "url": "https://github.com/FgsiDev/qris-api",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "apisku",
+   "url": "https://github.com/FgsiDev/apisku",
+   "text": "repositorty form api.siputzx.my.id",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "base-bot",
+   "url": "https://github.com/FgsiDev/base-bot",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}

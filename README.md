@@ -8,9 +8,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/FgsiDev/Baileys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-dark.svg"><img src="assets/project-baileys-light.svg" width="49%" alt="Baileys"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/Baileys-MessageBuilder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-messagebuilder-dark.svg"><img src="assets/project-baileys-messagebuilder-light.svg" width="49%" alt="Baileys-MessageBuilder"></picture></a>
+<a href="https://github.com/FgsiDev/Baileys-MessageBuilder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-messagebuilder-dark.svg"><img src="assets/project-baileys-messagebuilder-light.svg" width="49%" alt="Baileys-MessageBuilder"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/Baileys"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-dark.svg"><img src="assets/project-baileys-light.svg" width="49%" alt="Baileys"></picture></a>
 
-<a href="https://github.com/FgsiDev/codebase-memory-mcp-termux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codebase-memory-mcp-termux-dark.svg"><img src="assets/project-codebase-memory-mcp-termux-light.svg" width="49%" alt="codebase-memory-mcp-termux"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/edit-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-edit-mcp-dark.svg"><img src="assets/project-edit-mcp-light.svg" width="49%" alt="edit-mcp"></picture></a>
+<a href="https://github.com/FgsiDev/Store-SQLJs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-store-sqljs-dark.svg"><img src="assets/project-store-sqljs-light.svg" width="49%" alt="Store-SQLJs"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/Baileys-InMemory-Store"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-baileys-inmemory-store-dark.svg"><img src="assets/project-baileys-inmemory-store-light.svg" width="49%" alt="Baileys-InMemory-Store"></picture></a>
+
+<a href="https://github.com/FgsiDev/tsrelay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tsrelay-dark.svg"><img src="assets/project-tsrelay-light.svg" width="49%" alt="tsrelay"></picture></a>&nbsp;<a href="https://github.com/FgsiDev/llama.cpp-bin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-llama-cpp-bin-dark.svg"><img src="assets/project-llama-cpp-bin-light.svg" width="49%" alt="llama.cpp-bin"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
@@ -19,5 +21,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
 <a href="https://fgsi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/FgsiDev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://fgsi.koyeb.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="fgsi.koyeb.app"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=FgsiDev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
