@@ -1,9 +1,9 @@
 {
- "key": "6623351f",
+ "key": "8842ebde",
  "stars": 11,
- "contributions": 166,
- "repos": 35,
- "followers": 9,
+ "contributions": 175,
+ "repos": 36,
+ "followers": 10,
  "languages": [
   [
    "JavaScript",
@@ -119,16 +119,20 @@
    {
     "c": 0,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
  "pins": [
@@ -350,6 +354,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "luciaa",
+   "url": "https://github.com/FgsiDev/luciaa",
+   "text": "profile + shell things",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   },
   {
