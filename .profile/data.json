@@ -1,17 +1,21 @@
 {
- "key": "4701e3c0",
- "stars": 11,
- "contributions": 179,
- "repos": 36,
+ "key": "ed261f3a",
+ "stars": 12,
+ "contributions": 183,
+ "repos": 37,
  "followers": 11,
  "languages": [
   [
    "JavaScript",
-   9834243
+   9869081
   ],
   [
    "TypeScript",
    1255912
+  ],
+  [
+   "Rust",
+   110241
   ],
   [
    "C++",
@@ -26,8 +30,8 @@
    13321
   ],
   [
-   "CMake",
-   301
+   "CSS",
+   11274
   ]
  ],
  "days": [
@@ -107,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 4,
     "day": 20,
     "today": true
    },
@@ -120,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 4
  },
  "pins": [
@@ -224,6 +228,25 @@
     "cross-compiler",
     "github-actions",
     "knowledge-graph"
+   ]
+  },
+  {
+   "name": "FgsiTube",
+   "url": "https://github.com/FgsiDev/FgsiTube",
+   "text": "Web downloader video & audio custom mirip MeTube: frontend React, backend Rust, satu binary standalone.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "axum",
+    "downloader",
+    "metube",
+    "react",
+    "rust",
+    "self-hosted",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp"
    ]
   },
   {
