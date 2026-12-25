@@ -1,13 +1,13 @@
 {
- "key": "606a045d",
- "stars": 12,
- "contributions": 269,
- "repos": 38,
+ "key": "cff12889",
+ "stars": 13,
+ "contributions": 291,
+ "repos": 39,
  "followers": 12,
  "languages": [
   [
    "JavaScript",
-   9869081
+   9944268
   ],
   [
    "TypeScript",
@@ -133,14 +133,18 @@
    {
     "c": 22,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 22,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 4
  },
  "pins": [
@@ -200,7 +204,7 @@
    "url": "https://github.com/FgsiDev/llama.cpp-bin",
    "text": "Prebuilt llama.cpp binaries with auto hardware detection (CPU/CUDA/Vulkan/ROCm/Metal). One-line installer for Linux, Termux, macOS and Windows.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Shell",
    "topics": [
     "android",
@@ -247,6 +251,26 @@
    ]
   },
   {
+   "name": "llama.cpp-bin",
+   "url": "https://github.com/FgsiDev/llama.cpp-bin",
+   "text": "Prebuilt llama.cpp binaries with auto hardware detection (CPU/CUDA/Vulkan/ROCm/Metal). One-line installer for Linux, Termux, macOS and Windows.",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": [
+    "android",
+    "arm64",
+    "cuda",
+    "gguf",
+    "github-actions",
+    "huggingface",
+    "installer",
+    "llama",
+    "llama-cpp",
+    "llm"
+   ]
+  },
+  {
    "name": "FgsiTube",
    "url": "https://github.com/FgsiDev/FgsiTube",
    "text": "Web downloader video & audio custom mirip MeTube: frontend React, backend Rust, satu binary standalone.",
@@ -283,26 +307,6 @@
     "file-editor",
     "mcp",
     "mcp-server"
-   ]
-  },
-  {
-   "name": "llama.cpp-bin",
-   "url": "https://github.com/FgsiDev/llama.cpp-bin",
-   "text": "Prebuilt llama.cpp binaries with auto hardware detection (CPU/CUDA/Vulkan/ROCm/Metal). One-line installer for Linux, Termux, macOS and Windows.",
-   "fork": false,
-   "stars": 1,
-   "language": "Shell",
-   "topics": [
-    "android",
-    "arm64",
-    "cuda",
-    "gguf",
-    "github-actions",
-    "huggingface",
-    "installer",
-    "llama",
-    "llama-cpp",
-    "llm"
    ]
   },
   {
@@ -382,6 +386,24 @@
    "stars": 1,
    "language": "JavaScript",
    "topics": []
+  },
+  {
+   "name": "baileys-telegraf",
+   "url": "https://github.com/FgsiDev/baileys-telegraf",
+   "text": "Baileys-style socket Telegram",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "adapter",
+    "baileys",
+    "bot",
+    "socket",
+    "telegraf",
+    "telegram",
+    "telegram-bot",
+    "whatsapp"
+   ]
   },
   {
    "name": "x264",
